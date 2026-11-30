@@ -1,8 +1,10 @@
 # Pin assignments for aludec on the Terasic DE10-Lite (10M50DAF484C7G).
 
-#
-#   SW6 SW5 | SW4 SW3 SW2 | SW1  | SW0       LEDR2 LEDR1 LEDR0
-#   ALUOp   | funct3      | opb5 | funct7b5  ALUControl[2:0]
+# SW[6:5] correspond to ALUOp[1:0]
+# SW[4:2] correspond to funct3[2:0]
+# SW[1] corresponds to opb5
+# SW[0] corresponds to funct7b5 
+# LEDR[2:0] corresponds to ALUControl[2:0] <- these are our output bits 
 
 set pins {
   ALUOp[1]      PIN_A13
