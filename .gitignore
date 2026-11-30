@@ -3,3 +3,33 @@ lab2.pdf
 
 # macOS
 .DS_Store
+
+# Quartus generated output
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.sof
+*.pof
+*.jdi
+*.sld
+*.qarlog
+
+# Questa / ModelSim
+work/
+transcript
+*.wlf
+*.mpf
+*.cr.mti
+modelsim.ini
+vsim.ini
+
+# Icarus Verilog
+*.vvp
