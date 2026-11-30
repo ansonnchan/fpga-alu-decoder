@@ -1,8 +1,5 @@
 // Self-checking testbench for aludec.
-// Reads testbench.tv, where each line is:
-//   ALUOp[1:0] funct3[2:0] opb5 funct7b5 _ ALUControlExpected[2:0]
-// Inputs are applied 1 time unit after each rising clock edge and the
-// output is checked on the falling edge.
+// Reads testbench.tv
 
 module testbench();
   logic        clk, reset;
