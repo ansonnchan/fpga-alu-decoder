@@ -1,5 +1,7 @@
 // Exhaustive test vectors for aludec (all 128 input combinations)
+// xx     xxx    x    x       _  xxx
 // ALUOp funct3 opb5 funct7b5 _ ALUControl
+
 // ALUOp = 00
 0000000_000
 0000001_000
@@ -66,6 +68,7 @@
 0111101_001
 0111110_001
 0111111_001
+
 // ALUOp = 10
 1000000_000
 1000001_000
@@ -99,6 +102,7 @@
 1011101_010
 1011110_010
 1011111_010
+
 // ALUOp = 11
 1100000_000
 1100001_000
