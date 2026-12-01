@@ -12,7 +12,8 @@ This is my work for **Lab 2 of CPEN 211 (UBC, 2025W)**. The lab handout isn't in
 
 Flipping SW6–SW0 on the DE10-Lite and reading `ALUControl` on LEDR2–LEDR0:
 
-<!-- Paste the GitHub video URL here: drag assets/fpga-aludec-demo.mp4 into the GitHub README editor on this line -->
+https://github.com/user-attachments/assets/48665a05-89ab-474d-a090-3a12d269982b
+
 
 ### RTL Viewer
 
