@@ -10,8 +10,15 @@ This is my work for **Lab 2 of CPEN 211 (UBC, 2025W)**. The lab handout isn't in
 
 ## Demo
 
-<!-- TODO: add a photo or video of the decoder running on the DE10-Lite -->
-_TODO: demo video / preview_
+Flipping SW6–SW0 on the DE10-Lite and reading `ALUControl` on LEDR2–LEDR0:
+
+<!-- Paste the GitHub video URL here: drag assets/fpga-aludec-demo.mp4 into the GitHub README editor on this line -->
+
+### RTL Viewer
+
+The synthesized netlist in Quartus matches the hand-derived gate schematic:
+
+![Quartus RTL Viewer of aludec](assets/Quartus-RTL-equations.png)
 
 ## What it does
 
@@ -27,8 +34,6 @@ In a RISC-V processor, the ALU decoder takes a few instruction fields and tells 
 | 10 | 110 | x | 011 | or |
 | 10 | 111 | x | 010 | and |
 | other | | | 000 | unused |
-
-The design is structural. The output equations are built from gates instead of a `case` statement, and every unused input combination outputs `000`.
 
 ## Hardware setup
 
@@ -59,11 +64,7 @@ Inputs come from the slide switches and outputs go to the red LEDs, all at 3.3-V
 
 ### Build and program (Quartus)
 
-1. Create a project in `src/` targeting `10M50DAF484C7G`, with top-level entity `aludec`.
-2. Run **Tools → Tcl Scripts → `pins.tcl`** to apply the pin assignments.
-3. Start Compilation, check the circuit in the RTL Viewer, then use **Tools → Programmer** to load the `.sof` file.
+1. Open `aludec.qpf` from the repo root. The device, top-level entity and pin assignments are already set in `aludec.qsf`. If you start a fresh project, run **Tools → Tcl Scripts → `src/pins.tcl`** to apply the pins.
+2. Start Compilation, then check the circuit in **Tools → Netlist Viewers → RTL Viewer**.
+3. Open **Tools → Programmer**, choose **USB-Blaster** under Hardware Setup, and load `output_files/aludec.sof`.
 4. Flip SW6–SW0 and read the result on LEDR2–LEDR0.
-
-## What I learned
-
-<!-- TODO: edit this to reflect your own experience -->
