@@ -21,6 +21,16 @@ The synthesized netlist in Quartus matches the hand-derived gate schematic:
 
 ![Quartus RTL Viewer of aludec](assets/Quartus-RTL-equations.png)
 
+### Simulation
+
+The self-checking testbench ([`src/testbench.sv`](src/testbench.sv)) applies all 128 input combinations from [`src/testbench.tv`](src/testbench.tv). It applies one vector per clock cycle and compares `ALUControl` to the expected value on each falling edge. In Questa, every vector passes:
+
+![Questa transcript: 128 tests completed with 0 errors](assets/questa-transcript.png)
+
+The waveform shows the inputs sweeping through ALUOp `00` → `01` → `10` → `11`, with `ALUControl` matching `ALUControlExpected` the whole way:
+
+![Questa waveform of the full 128-vector run](assets/questa-waveforms.png)
+
 ## What it does
 
 In a RISC-V processor, the ALU decoder takes a few instruction fields and tells the ALU which operation to run. It's purely combinational: 7 input bits in, 3 output bits out.
